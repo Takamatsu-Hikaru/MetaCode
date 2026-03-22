@@ -1,0 +1,16 @@
+[project]
+name = "metacode-backend"
+version = "0.1.0"
+description = "MetaCode backend service"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.116.0,<1.0.0",
+  "openai>=2.26.0,<3.0.0",
+  "pydantic>=2.9.0,<3.0.0",
+  "pypdf>=6.9.1,<7.0.0",
+  "uvicorn[standard]>=0.31.0,<1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

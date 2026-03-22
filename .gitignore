@@ -1,0 +1,11 @@
+backend/data/metacode.db
+backend/data/*.db
+backend/data/*.sqlite
+frontend/dist/
+frontend/node_modules/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.env
+.env.*
+.venv/
