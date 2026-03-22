@@ -1,8 +1,17 @@
 ﻿# MetaCode
 
-MetaCode is a learning workspace for understanding research papers and codebases together.
+> Read the paper. Read the repo. Verify the understanding.
 
-Instead of acting like a generic RAG chatbot, MetaCode is designed around one core loop:
+MetaCode is a learning workspace for understanding research papers and codebases together.
+It is built for the moment where a paper explains the idea, a repo hides the flow, and a learner needs structure before detail.
+
+**Status:** early prototype  
+**Stack:** React + Vite, FastAPI, SQLite  
+**Focus:** paper-to-code learning, code explanation, reading order, learning memory
+
+## What It Does
+
+MetaCode is designed around one learning loop:
 
 1. import a paper and a repo
 2. build a reading map
@@ -11,7 +20,7 @@ Instead of acting like a generic RAG chatbot, MetaCode is designed around one co
 5. test understanding with follow-up questions and mini quizzes
 6. retain notes and learning history over time
 
-## Why MetaCode
+## Why It Exists
 
 Reading ML systems is usually fragmented:
 
@@ -37,27 +46,7 @@ The current version includes:
 - mini quiz generation and answer checking
 - one-click local startup scripts for Windows
 
-## Product Direction
-
-The long-term product direction is:
-
-- `V1`: paper + repo import, outline, code-span explanation, notes, history
-- `V2`: active questioning and better diagnosis of learning gaps
-- `V3`: runtime understanding, trace capture, execution-aware explanation
-- `V4`: visual understanding of tensor flow, shape changes, and execution structure
-
-The design principle is simple:
-
-`teach structure first, then local code, then verify understanding`
-
-## Stack
-
-- Frontend: React, TypeScript, Vite
-- Backend: FastAPI, Python 3.11+
-- Storage: SQLite
-- LLM access: OpenAI-compatible client configuration
-
-## Run Locally
+## Quick Start
 
 ### Backend
 
@@ -100,6 +89,19 @@ Create a desktop shortcut with:
 powershell -ExecutionPolicy Bypass -File .\create_desktop_shortcut.ps1
 ```
 
+## Product Direction
+
+The long-term direction is staged like this:
+
+- `V1`: paper + repo import, outline, code-span explanation, notes, history
+- `V2`: active questioning and better diagnosis of learning gaps
+- `V3`: runtime understanding, trace capture, execution-aware explanation
+- `V4`: visual understanding of tensor flow, shape changes, and execution structure
+
+Core principle:
+
+`teach structure first, then local code, then verify understanding`
+
 ## Configuration
 
 The backend reads LLM settings from environment variables.
@@ -139,11 +141,9 @@ V1_ROADMAP.md
 - `DATA_MODEL.md`: data model notes
 - `V1_ROADMAP.md`: staged roadmap
 
-## Status
+## Good Fit
 
-This is an early product prototype, not a polished production system.
-
-The current repo is strongest as:
+This repo is currently strongest as:
 
 - a product prototype
 - a research learning tool demo
